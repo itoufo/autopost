@@ -1,0 +1,120 @@
+.account-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.account-card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.account-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-right: 16px;
+  object-fit: cover;
+}
+
+.account-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.account-username {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #8e8e8e;
+}
+
+.account-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  padding: 16px 0;
+  border-top: 1px solid #efefef;
+  border-bottom: 1px solid #efefef;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #8e8e8e;
+  margin-top: 4px;
+}
+
+.account-bio {
+  margin: 16px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #262626;
+}
+
+.account-website {
+  display: inline-block;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #0095f6;
+  text-decoration: none;
+}
+
+.account-website:hover {
+  text-decoration: underline;
+}
+
+.account-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary {
+  background-color: #efefef;
+  color: #262626;
+}
+
+.btn-secondary:hover {
+  background-color: #dbdbdb;
+}
+
+.btn-danger {
+  background-color: #ed4956;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c13584;
+}
+
+.account-updated {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #8e8e8e;
+  text-align: center;
+}
